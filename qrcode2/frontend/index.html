@@ -24,8 +24,28 @@
             <div class="logo-area">
                 <i data-lucide="truck" width="24" height="24"></i> FACHINI<span>LOG</span>
             </div>
-            <i data-lucide="menu" width="24" height="24"></i>
+            <button id="btnOpenMenu" class="btn-icon-menu">
+                <i data-lucide="menu" width="24" height="24"></i>
+            </button>
         </header>
+
+        <!-- Menu Lateral (Side Menu / Drawer) -->
+        <div class="side-menu-overlay" id="sideMenuOverlay">
+            <div class="side-menu" id="sideMenu">
+                <div class="side-menu-header">
+                    <h3>Menu</h3>
+                    <button id="btnCloseMenu" class="btn-close-menu">
+                        <i data-lucide="x" width="24" height="24"></i>
+                    </button>
+                </div>
+                <nav class="side-menu-nav">
+                    <a href="#" id="menuHistory" class="menu-item">
+                        <i data-lucide="history" width="20" height="20"></i>
+                        <span>Histórico</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
 
         <!-- Scanner Input -->
         <div class="scanner-section">

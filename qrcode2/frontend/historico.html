@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fachini - Histórico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <a href="index.html" style="color: white; display: flex; align-items: center;">
+                    <i data-lucide="arrow-left" width="24" height="24"></i>
+                </a>
+                <div class="logo-area">
+                    Histórico
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Histórico -->
+        <div class="list-section">
+            <div class="empty-state">
+                <i data-lucide="history" width="48" height="48" stroke-width="1.5"></i>
+                <p>O histórico está vazio.<br>Nenhuma atividade recente encontrada.</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Inicializa ícones
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

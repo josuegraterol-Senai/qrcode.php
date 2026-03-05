@@ -24,6 +24,13 @@ const cameraModal = document.getElementById('cameraModal');
 const btnCloseCamera = document.getElementById('btnCloseCamera');
 const btnSimulateCapture = document.getElementById('btnSimulateCapture');
 
+// Elementos do Menu Lateral
+const sideMenu = document.getElementById('sideMenu');
+const sideMenuOverlay = document.getElementById('sideMenuOverlay');
+const btnOpenMenu = document.getElementById('btnOpenMenu');
+const btnCloseMenu = document.getElementById('btnCloseMenu');
+const menuHistory = document.getElementById('menuHistory');
+
 // Função para mostrar notificação rápida
 function showToast(message, type = 'success') {
     toastMsg.textContent = message;
@@ -33,6 +40,28 @@ function showToast(message, type = 'success') {
         toast.classList.remove('show');
     }, 2500);
 }
+
+// Funções do Menu Lateral
+function openMenu() {
+    sideMenuOverlay.classList.add('active');
+    sideMenu.classList.add('active');
+}
+
+function closeMenu() {
+    sideMenuOverlay.classList.remove('active');
+    sideMenu.classList.remove('active');
+}
+
+// Eventos do Menu Lateral
+btnOpenMenu.addEventListener('click', openMenu);
+btnCloseMenu.addEventListener('click', closeMenu);
+sideMenuOverlay.addEventListener('click', (e) => {
+    if (e.target === sideMenuOverlay) closeMenu();
+});
+menuHistory.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.location.href = 'historico.html';
+});
 
 // Função para formatar data e hora
 function formatDateTime(dbDate) {
